@@ -1,0 +1,280 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0b0714;
+    color: white;
+}
+
+/* Navigation */
+header {
+    background: #120d20;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.4);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    color: white;
+}
+
+.logo span,
+.section-title span {
+    color: #a855f7;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #c084fc;
+}
+
+/* Home Section */
+.home {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 10%;
+    gap: 40px;
+}
+
+.home-content {
+    max-width: 600px;
+}
+
+.home-content h3 {
+    font-size: 24px;
+    color: #c084fc;
+}
+
+.home-content h1 {
+    font-size: 55px;
+    margin: 10px 0;
+}
+
+.home-content h2 {
+    font-size: 25px;
+    color: #a855f7;
+}
+
+.home-content p {
+    color: #c4b5d5;
+    line-height: 1.8;
+    margin: 20px 0 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #9333ea;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #7e22ce;
+    transform: translateY(-3px);
+}
+
+/* Profile Circle */
+.profile-circle {
+    width: 270px;
+    height: 270px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #9333ea, #312e81);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 75px;
+    font-weight: bold;
+    color: white;
+    border: 6px solid #c084fc;
+    box-shadow: 0 0 35px rgba(168,85,247,0.5);
+}
+
+/* Common Sections */
+.section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.about-text {
+    max-width: 850px;
+    margin: auto;
+    color: #c4b5d5;
+    line-height: 2;
+    font-size: 16px;
+}
+
+/* Cards */
+.card {
+    background: #181126;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #35204d;
+    margin: 15px auto;
+    max-width: 650px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #a855f7;
+    box-shadow: 0 0 20px rgba(168,85,247,0.2);
+}
+
+.card h3 {
+    color: #c084fc;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #c4b5d5;
+    margin: 8px 0;
+}
+
+/* Skills */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill {
+    background: #181126;
+    border: 1px solid #9333ea;
+    padding: 20px 35px;
+    border-radius: 12px;
+    color: #e9d5ff;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background: #9333ea;
+    transform: scale(1.05);
+}
+
+/* Projects */
+.projects-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.projects-container .card {
+    flex: 1;
+    min-width: 250px;
+}
+
+/* Contact */
+.contact-info {
+    line-height: 2.5;
+    color: #c4b5d5;
+}
+
+.contact-info a {
+    color: #c084fc;
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: #120d20;
+    padding: 25px;
+    color: #c4b5d5;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 50px 6%;
+    }
+
+    .home-content h1 {
+        font-size: 38px;
+    }
+
+    .profile-circle {
+        width: 200px;
+        height: 200px;
+        font-size: 55px;
+    }
+
+    .section {
+        padding: 60px 6%;
+    }
+}
+
+/* Scroll Animation */
+.hidden {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+.profile-photo {
+    width: 270px;
+    height: 270px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #c084fc;
+    box-shadow: 0 0 35px rgba(168,85,247,0.5);
+}
